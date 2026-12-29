@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **sznicole/sznicole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,30 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# hey, i'm nicole! ☕️
+
+👩‍💻 i love understanding complex, versatile problems and building meaningful, efficient solutions that address them :)
+
+### a little about me
+
+- i'm currently a 3rd year, computer science student at UC Davis (expected graduation: june 2028)
+- **interests:** backend · full stack · solutions engineering
+- let's talk: [LinkedIn](https://www.linkedin.com/in/nicole-szeto-ns) · [Email](mailto:szetonicole8@gmail.com)
+
+### where i've been
+
+- **AWS (Athena)** · Software Development Engineer Intern · Summer 2026
+- **AWS (Glue)** · Software Development Engineer Intern · Summer 2025
+- **[Clubly](https://clubly.org/)** · Software Engineer · April 2025 - December 2025
+
+### what i'm currently working on
+ 
+- **AggieWorks, President:** leading organization of about 50 SWEs, designers, PMs, and marketers across 5 product teams. Previously Director of Engineering.
+ 
+### tools i use
+ 
+- **Languages:** Python, Java, Typescript, Javascript, C++, C 
+- **Cloud and infrastructure:** AWS (Lambda, DynamoDB), GitHub Actions, Cloudflare Tunnel  
+- **Product:** PostHog, Notion
+ 
