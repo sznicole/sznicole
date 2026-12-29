@@ -31,7 +31,7 @@ Here are some ideas to get you started:
 
 ### what i'm currently working on
  
-- **AggieWorks, President:** leading organization of about 50 SWEs, designers, PMs, and marketers across 5 product teams. Previously Director of Engineering.
+- **[AggieWorks](https://aggieworks.org/), President:** leading organization of about 50 SWEs, designers, PMs, and marketers across 5 product teams. Previously Director of Engineering.
  
 ### tools i use
  
