@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 
 ### a little about me
 
-- i'm currently a 3rd year, computer science student at UC Davis (expected graduation: june 2028)
+- i'm currently a 3rd year at UC Davis, majoring in computer science and minoring in business (expected graduation: june 2028)
 - **interests:** backend · full stack · solutions engineering
 - let's talk: [LinkedIn](https://www.linkedin.com/in/nicole-szeto-ns) · [Email](mailto:szetonicole8@gmail.com)
 
